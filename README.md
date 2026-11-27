@@ -17,13 +17,13 @@ This project explores how Artificial Intelligence is being adopted across indust
 ## Dashboard Preview
 
 ### Page 1 — Global AI Adoption Overview
-![Page 1](screenshots/page-1.png)
+![Global AI Adoption Overview](screenshots/Global%20AI%20Adoption%20Overview.png)
 
 ### Page 2 — AI Industry & Workforce Impact
-![Page 2](screenshots/page-2.png)
+![AI Industry & Workforce Impact](screenshots/AI%20Industry%20%26%20Workforce%20Impact.png)
 
 ### Page 3 — AI Investment & Public Sentiment
-![Page 3](screenshots/page-3.png)
+![AI Investment & Public Sentiment](screenshots/AI%20Investment%20%26%20Public%20Sentiment.png)
 
 ## Repository Structure
 
